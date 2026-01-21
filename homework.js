@@ -103,7 +103,7 @@ function checkLogin() {
     } else {
       alert('Неверный пароль');
     }
-  } else if (login === '' || password === null) {
+  } else if (login === '' || login === null) {
     alert('Отменено');
   } else {
     alert('Я вас не знаю');
